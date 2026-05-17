@@ -4,13 +4,13 @@ A TypeScript implementation of the algorithm in:
 
 > **Algorithmic Typewriter Art: Can 1000 Words Paint a Picture?**
 > Jules Kuehn and David Mould, Carleton University.
-> *Graphics Interface 2021*, Article 13. [`gi2021-13.pdf`](./gi2021-13.pdf)
+> *Graphics Interface 2021*, Article 13. [Proceedings page](https://graphicsinterface.org/proceedings/gi2021/gi2021-13/) · [PDF](https://graphicsinterface.org/wp-content/uploads/gi2021-13.pdf)
 
 Reproduce a grayscale photograph as **typewriter art** — a grid of overstruck characters whose multiplicative ink blend approximates the target image. The pipeline outputs both a rendered PNG preview and a text file of typing instructions a human (or a robot) could execute on a real typewriter.
 
 The paper's central trick is to type four overlapping layers of characters, with each layer's origin offset by half a character horizontally, vertically, or both. Combined with strike-force tonal variation, multiplicative compositing of these layers gets effective spatial resolution well below the size of a single character cell — the paper claims "less than 1/16 of a character" in high-contrast regions.
 
-![example output](output.png)
+![example output](output-example.png)
 
 ---
 
@@ -192,8 +192,7 @@ scripts/
 char-sheet.png         # Example sheet (Menlo, 3 tones)
 char-sheet-labels.json # Matching label map
 frames/                # Example per-cycle export
-output.png             # Example final render
-gi2021-13.pdf          # The Kuehn & Mould 2021 paper this implements
+output-example.png     # Example final render (committed; output.png is gitignored)
 ```
 
 ---
